@@ -17,7 +17,7 @@
     button:active { transform: scale(.96); }
     button:focus-visible { outline: 3px solid white; outline-offset: 4px; }
     #heartDisplay[hidden], button[hidden] { display: none; }
-    .heart-display { width: 190px; height: 190px; display: grid; place-items: center; margin: 24px auto 0; border-radius: 50%; background: #ffffff09; box-shadow: 0 0 60px #e52b5220; }
+    .heart-display { position: relative; width: 190px; height: 190px; display: grid; place-items: center; margin: 24px auto 0; border-radius: 50%; background: #ffffff09; box-shadow: 0 0 60px #e52b5220; }     .heart-display:not([hidden])::before { content: ''; position: absolute; z-index: 2; top: calc(50% - 14px); left: calc(50% - 12px); width: 4px; height: 6px; border-radius: 50%; background: #7d0d2b; box-shadow: 20px 0 0 #7d0d2b; }     .heart-display:not([hidden])::after { content: ''; position: absolute; z-index: 2; top: calc(50% + 2px); left: 50%; width: 18px; height: 10px; transform: translateX(-50%); border-bottom: 3px solid #7d0d2b; border-radius: 0 0 50% 50%; }
     .heart { position: relative; width: 86px; height: 86px; transform: rotate(-45deg); border-radius: 10px; background: #f21f4e; filter: drop-shadow(0 18px 24px #e0154360); animation: pulse 1.8s ease-in-out infinite; }
     .heart:before, .heart:after { content: ''; position: absolute; width: 86px; height: 86px; border-radius: 50%; background: inherit; }
     .heart:before { top: -43px; left: 0; }
