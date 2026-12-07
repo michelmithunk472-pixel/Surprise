@@ -17,7 +17,7 @@
     button:active { transform: scale(.96); }
     button:focus-visible { outline: 3px solid white; outline-offset: 4px; }
     #heartDisplay[hidden], button[hidden] { display: none; }
-    .heart-display { position: relative; width: 190px; height: 190px; display: grid; place-items: center; margin: 24px auto 0; border-radius: 50%; background: #ffffff09; box-shadow: 0 0 60px #e52b5220; }     .heart-display:not([hidden])::before { content: ''; position: absolute; z-index: 2; top: calc(50% - 14px); left: calc(50% - 12px); width: 4px; height: 6px; border-radius: 50%; background: #7d0d2b; box-shadow: 20px 0 0 #7d0d2b; }     .heart-display:not([hidden])::after { content: ''; position: absolute; z-index: 2; top: calc(50% + 2px); left: 50%; width: 18px; height: 10px; transform: translateX(-50%); border-bottom: 3px solid #7d0d2b; border-radius: 0 0 50% 50%; }
+    .heart-display { position: relative; width: 190px; height: 190px; display: grid; place-items: center; margin: 24px auto 0; border-radius: 50%; background: #ffffff09; box-shadow: 0 0 60px #e52b5220; }     .heart-display:not([hidden])::before, .heart-display:not([hidden])::after { display: none; } .heart-face { position: absolute; z-index: 3; top: 47%; left: 50%; display: flex; flex-direction: column; align-items: center; gap: 6px; transform: translate(-50%, -50%); pointer-events: none; } .eyes { display: flex; gap: 14px; } .eyes span { width: 5px; height: 6px; border-radius: 50%; background: #7d0d2b; } .smile { width: 18px; height: 10px; border-bottom: 3px solid #7d0d2b; border-radius: 0 0 50% 50%; }
     .heart { position: relative; width: 86px; height: 86px; transform: rotate(-45deg); border-radius: 10px; background: #f21f4e; filter: drop-shadow(0 18px 24px #e0154360); animation: pulse 1.8s ease-in-out infinite; }
     .heart:before, .heart:after { content: ''; position: absolute; width: 86px; height: 86px; border-radius: 50%; background: inherit; }
     .heart:before { top: -43px; left: 0; }
@@ -35,7 +35,7 @@
   <main><section aria-label="A surprise for you">
     <h1 id="title" aria-live="polite">A little surprise for you</h1>
     <p id="message" aria-live="polite">Made with code, just for you.</p>
-    <div id="heartDisplay" class="heart-display" aria-hidden="true" hidden><span class="heart"></span></div>
+    <div id="heartDisplay" class="heart-display" aria-hidden="true" hidden><span class="heart"></span><span class="heart-face"><span class="eyes"><span></span><span></span></span><span class="smile"></span></span></div>
     <button id="nextButton" type="button">Tap to see next</button>
   </section></main>
   <script>
