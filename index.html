@@ -45,8 +45,8 @@
     const nextButton = document.getElementById('nextButton');
     const recipient = new URLSearchParams(location.search).get('for');
     const steps = [
-      { title: 'A little surprise for you', message: 'Made with code, just for you.', button: 'Tap to see next' },
-      { title: 'I think you are amazing', message: 'I wanted to make you smile.', button: 'Tap to see next' },
+      { title: 'A little surprise for you', message: 'Made with code.', button: 'Tap to see next' },
+      { title: 'I think you are amazing', message: 'Wanted to make you smile.', button: 'Tap to see next' },
       { title: 'For you', message: 'One last tap...', button: 'Tap to see your heart' },
       { title: recipient ? `For ${recipient.slice(0, 30)}` : 'For you', message: 'A little heart, just for you.', button: null }
     ];
